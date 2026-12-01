@@ -5,6 +5,17 @@
 > 本页面及 KoishiPro2 iOS 个人修改版由 **Hex（爱发电 ID：ihexdev）** 维护。本人已入驻爱发电，欢迎访问我的创作者主页：[https://ifdian.net/a/ihexdev](https://ifdian.net/a/ihexdev)。
 
 ## 📦 IPA 下载
+### 2026-12-01
+- **下载地址1**：[koishi.pro]( https://sapi.moecube.com:444/cdn/ex/koishipro2-hex/release/KoishiPro2-1.036.2-Camellia-2612.ipa)  
+- **更新内容**：   
+1. 卡组训练：可在编辑器进入 Koishi 先行服与 AI 对练，自选先后攻、洗牌和起手张数，支持整局重开。退出时可保存录像，未保存的卡组编辑会保留。   
+2. MyCard 联机：支持创建自定义房间，好友可凭房间号加入私密房间。   
+3. 支持云卡组：支持上传、下载和删除。   
+4. 更新内置卡片资料至 2026 年 11 月 30 日版本。   
+
+首次启动或更新后可能需要同步卡牌资料，请保持网络连接。   
+建议更新前备份自己的 ygopro2 文件夹。  
+
 ### 2026-09-13
 - **下载地址1**：[koishi.pro](https://cdn02.moecube.com:444/ex/koishipro2-hex/release/KoishiPro2-1.036.2-Tulipa-2609.1.ipa)  
 - **下载地址2**：[koishi.pro](https://cdntx.moecube.com/ex/koishipro2-hex/release/KoishiPro2-1.036.2-Tulipa-2609.1.ipa)   
